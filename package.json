@@ -1,0 +1,17 @@
+{
+  "name": "bilancio-proforma-dcf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Bilancio pro-forma e valutazione DCF — applicazione autonoma servita da Express",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node server.js",
+    "server": "node server.js",
+    "build": "node -e \"console.log('Nessuna build necessaria: il bundle è già in public/index.html')\"",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

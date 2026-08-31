@@ -1,0 +1,9 @@
+# Usato SOLO se su Railway si sceglie il builder Nixpacks al posto del
+# Dockerfile (Settings → Build → Builder). Il comando è `npm install` e non
+# `npm ci`, perché `npm ci` rimuove node_modules e va in conflitto con la
+# cache montata da Railway su /app/node_modules/.cache (errore EBUSY).
+[phases.install]
+cmds = ["npm install --omit=dev --no-audit --no-fund"]
+
+[start]
+cmd = "node server.js"
